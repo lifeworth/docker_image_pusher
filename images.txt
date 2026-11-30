@@ -28,23 +28,9 @@
 #photoprism/photoprism:preview
 #rclone/rclone
 #minio/minio:latest
-#openjdk:17-slim
-#alpine/socat
-#xiaoyaliu/glue
-#haroldli/xiaoya-tvbox
-#lsposed/clash-meta
-#dreamacro/clash
-#metacubex/mihomo:latest
-#haishanh/yacd:latest
-#php:7.2.31-fpm
-#composer:2
-#photoprism/photoprism:preview
-#mariadb:10.5.12
-#docker.io/library/node:24-slim
-#ghcr.io/immich-app/immich-server:v2
-#ghcr.io/immich-app/immich-machine-learning:v2
-#docker.io/valkey/valkey:9@sha256:546304417feac0874c3dd576e0952c6bb8f06bb4093ea0c9ca303c73cf458f63
-#ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@sha256:bcf63357191b76a916ae5eb93464d65c07511da41e3bf7a8416db519b40b1c23
-#rustdesk/rustdesk-server:latest
-#fireflyiii/core:latest
-curlimages/curl:latest
+
+# ==== Immich (2026-11-30 Hermes) ====
+--platform=linux/arm64 ghcr.io/immich-app/immich-server:release
+--platform=linux/arm64 ghcr.io/immich-app/immich-machine-learning:release
+--platform=linux/arm64 docker.io/valkey/valkey:9
+--platform=linux/arm64 ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
