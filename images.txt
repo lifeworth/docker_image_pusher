@@ -39,3 +39,6 @@
 --platform=linux/amd64 ghcr.io/immich-app/immich-server:release
 --platform=linux/amd64 docker.io/valkey/valkey:9
 --platform=linux/amd64 ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
+
+# cloudflared for Synology tunnel
+--platform=linux/amd64 cloudflare/cloudflared:latest
