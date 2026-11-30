@@ -30,7 +30,12 @@
 #minio/minio:latest
 
 # ==== Immich (2026-11-30 Hermes) ====
---platform=linux/arm64 ghcr.io/immich-app/immich-server:release
---platform=linux/arm64 ghcr.io/immich-app/immich-machine-learning:release
---platform=linux/arm64 docker.io/valkey/valkey:9
---platform=linux/arm64 ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
+#--platform=linux/arm64 ghcr.io/immich-app/immich-server:release
+#--platform=linux/arm64 ghcr.io/immich-app/immich-machine-learning:release
+#--platform=linux/arm64 docker.io/valkey/valkey:9
+#--platform=linux/arm64 ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
+
+# ==== Immich for Synology (amd64, 2026-11-30) ====
+--platform=linux/amd64 ghcr.io/immich-app/immich-server:release
+--platform=linux/amd64 docker.io/valkey/valkey:9
+--platform=linux/amd64 ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0
