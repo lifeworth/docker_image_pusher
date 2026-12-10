@@ -42,3 +42,6 @@
 
 # cloudflared for Synology tunnel
 --platform=linux/amd64 cloudflare/cloudflared:latest
+
+# ==== DailyCheckIn for Synology (amd64, 2026-12-10) ====
+--platform=linux/amd64 sitoi/dailycheckin:latest
