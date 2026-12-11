@@ -45,3 +45,6 @@
 
 # ==== DailyCheckIn for Synology (amd64, 2026-12-10) ====
 --platform=linux/amd64 sitoi/dailycheckin:latest
+
+# ==== Signin Console base image (2026-12-11) ====
+--platform=linux/amd64 python:3.12-slim
